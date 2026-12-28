@@ -7,13 +7,63 @@
 <p><strong>温暖语法 · 干净美学 · 品牌青绿 — 为专注阅读而设计的 VS Code 主题</strong><br/>
 <em>Warm syntax, clean aesthetic, brand teal — a VS Code theme designed for focused reading</em></p>
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/Knowlyr.knowlyr-theme?label=VS%20Code%20Marketplace&color=0d6b5e)](https://marketplace.visualstudio.com/items?itemName=Knowlyr.knowlyr-theme)
+[![CI](https://github.com/knowlyr/knowlyr-theme/actions/workflows/ci.yml/badge.svg)](https://github.com/knowlyr/knowlyr-theme/actions/workflows/ci.yml)
 [![VS Code](https://img.shields.io/badge/VS_Code-^1.75.0-blue.svg)](https://code.visualstudio.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Themes](https://img.shields.io/badge/Themes-2_(Dark_+_Light)-teal.svg)](#themes)
 
-[Themes](#themes) · [Color Palette](#color-palette) · [Terminal](#terminal) · [Install](#install) · [Ecosystem](#ecosystem)
+[Install](#install) · [Themes](#themes) · [Design Principles](#design-principles) · [Color Palette](#color-palette) · [Terminal](#terminal) · [Ecosystem](#ecosystem)
 
 </div>
+
+---
+
+## Install
+
+### From VS Code Marketplace (Recommended)
+
+- **Marketplace page**: [Knowlyr Theme on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Knowlyr.knowlyr-theme)
+- **VS Code Extensions panel**: Press `Cmd+Shift+X` (`Ctrl+Shift+X`), search **`Knowlyr Theme`**, and click **Install**.
+- **Command line**:
+
+```bash
+code --install-extension Knowlyr.knowlyr-theme
+```
+
+Then press `Cmd+K Cmd+T` (`Ctrl+K Ctrl+T`) and select **Knowlyr Dark** or **Knowlyr Light**.
+
+### Auto Dark/Light Switching
+
+在 VS Code `settings.json` 中添加：
+
+```json
+{
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredDarkColorTheme": "Knowlyr Dark",
+  "workbench.preferredLightColorTheme": "Knowlyr Light"
+}
+```
+
+系统切换明暗模式时，主题自动跟随。
+
+### From Source (Manual)
+
+<details>
+<summary>手动从源码安装</summary>
+
+```bash
+# Clone
+git clone https://github.com/knowlyr/knowlyr-theme.git
+
+# Copy to VS Code extensions
+cp -r knowlyr-theme ~/.vscode/extensions/knowlyr-theme
+
+# Restart VS Code, then:
+# Cmd+K Cmd+T → select "Knowlyr Dark" or "Knowlyr Light"
+```
+
+</details>
 
 ---
 
@@ -79,37 +129,6 @@ ANSI 16 色经过品牌色重分配：
 | Red / Blue / Yellow | unchanged | unchanged | Functional colors untouched |
 
 终端光标、命令装饰器、搜索高亮均对齐品牌色。
-
----
-
-## Install
-
-### From Source (Manual)
-
-```bash
-# Clone
-git clone https://github.com/knowlyr/knowlyr-theme.git
-
-# Copy to VS Code extensions
-cp -r knowlyr-theme ~/.vscode/extensions/knowlyr-theme
-
-# Restart VS Code, then:
-# Cmd+K Cmd+T → select "Knowlyr Dark" or "Knowlyr Light"
-```
-
-### Auto Dark/Light Switching
-
-在 VS Code `settings.json` 中添加：
-
-```json
-{
-  "window.autoDetectColorScheme": true,
-  "workbench.preferredDarkColorTheme": "Knowlyr Dark",
-  "workbench.preferredLightColorTheme": "Knowlyr Light"
-}
-```
-
-系统切换明暗模式时，主题自动跟随。
 
 ---
 
