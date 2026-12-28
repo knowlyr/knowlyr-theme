@@ -8,11 +8,11 @@
   "icon": "assets/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/liuxiaotong/knowlyr-theme"
+    "url": "https://github.com/knowlyr/knowlyr-theme"
   },
-  "homepage": "https://github.com/liuxiaotong/knowlyr-theme",
+  "homepage": "https://knowlyr.com",
   "bugs": {
-    "url": "https://github.com/liuxiaotong/knowlyr-theme/issues"
+    "url": "https://github.com/knowlyr/knowlyr-theme/issues"
   },
   "engines": {
     "vscode": "^1.75.0"
